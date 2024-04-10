@@ -4,7 +4,7 @@ Welcome to the Nexus wiki!
 
 ## Database Schema Design
 
-![nexus-database-schema](Nexus%20Schema.png)
+![Nexus Schema](https://github.com/a2011mccord/Nexus/assets/130179048/1ce2d14c-c592-48f4-a9e4-a26282d4d68f)
 
 ## API Documentation
 
